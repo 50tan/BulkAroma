@@ -69,7 +69,7 @@ export default function SearchBar({
             }}
             onFocus={() => setShowSuggestions(true)}
             onBlur={() => setTimeout(() => setShowSuggestions(false), 150)}
-            placeholder="Search raw materials — Iso E Super, Linalool, CAS 78-70-6..."
+            placeholder="Search materials or CAS number"
             className={`w-full border border-gray-300 rounded-lg bg-white text-gray-900 placeholder-gray-400
               focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent
               ${compact
