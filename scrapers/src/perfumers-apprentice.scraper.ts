@@ -1,6 +1,6 @@
 import axios from 'axios';
 import * as cheerio from 'cheerio';
-import pLimit from 'p-limit';
+import pLimit from './p-limit';
 import { BaseScraper, ParsedProduct, ParsedVariant, ScrapeOptions, ScrapeRunSummary } from './base.scraper';
 import { normalizeName, parseQuantityString, extractCasNumber } from './normalizer';
 
