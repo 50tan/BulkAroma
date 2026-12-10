@@ -1,7 +1,7 @@
 import axios, { AxiosRequestConfig } from 'axios';
 import * as cheerio from 'cheerio';
 import { createClient, SupabaseClient } from '@supabase/supabase-js';
-import pLimit from 'p-limit';
+import pLimit from './p-limit';
 import { config } from './config';
 
 export type SupplierKey = 'psh' | 'fraterworks' | 'pa';
